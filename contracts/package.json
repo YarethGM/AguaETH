@@ -1,0 +1,36 @@
+{
+  "name": "aguapay-contracts",
+  "version": "1.0.0",
+  "description": "Smart contracts for AquaPay Web3 on Scroll and Arbitrum",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "coverage": "hardhat coverage",
+    "deploy:scroll": "hardhat run scripts/deploy.scroll.ts --network scrollSepolia",
+    "deploy:arbitrum": "hardhat run scripts/deploy.arbitrum.ts --network arbitrumGoerli",
+    "verify:scroll": "hardhat verify --network scrollSepolia",
+    "verify:arbitrum": "hardhat verify --network arbitrumGoerli"
+  },
+  "devDependencies": {
+    "@ethersproject/abi": "^5.7.0",
+    "@ethersproject/providers": "^5.7.0",
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.5",
+    "@nomicfoundation/hardhat-ethers": "^3.0.5",
+    "@nomicfoundation/hardhat-network-helpers": "^1.0.8",
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@nomicfoundation/hardhat-verify": "^2.0.3",
+    "@typechain/ethers-v6": "^0.5.1",
+    "@typechain/hardhat": "^9.1.0",
+    "chai": "^4.3.10",
+    "dotenv": "^16.4.1",
+    "ethers": "^6.11.1",
+    "hardhat": "^2.19.2",
+    "solidity-coverage": "^0.8.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.6"
+  }
+}
+

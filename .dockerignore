@@ -1,0 +1,9 @@
+node_modules
+target
+.next
+.git
+.env
+*.log
+.DS_Store
+coverage
+

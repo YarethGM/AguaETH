@@ -1,0 +1,66 @@
+# Dependencies
+node_modules/
+vendor/
+target/
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+artifacts/
+cache/
+typechain-types/
+
+# Environment
+.env
+.env.local
+.env.*.local
+**/.env
+**/.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+
+# Contracts
+contracts/.openzeppelin/
+hardhat.config.js
+
+# Frontend
+frontend/.next/
+frontend/out/
+frontend/node_modules/
+frontend/.vercel
+
+# Backend
+backend/target/
+backend/**/*.rs.bk
+*.pdb
+
+# Testing
+coverage/
+*.log
+test-results/
+
+# Temporary
+tmp/
+temp/
+*.tmp
+
+# Secrets
+*.key
+*.pem
+.secrets/
+private-keys/
+
+# Deploy scripts outputs
+deployments/
+hardhat-deploy/
